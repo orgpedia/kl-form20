@@ -1,0 +1,6 @@
+# A person's decisions on keys (template.ec-form20 spec.md §E4, §E16). Written by take_downloads: the
+# sources with no constituency number got a serial (p1, p2…) and a second file of one unit -2. To give
+# one a better unit, change its key here and run make take_downloads again.
+by_url:
+  'http://103.135.131.131/pdf/byeelection2015/136/F_20.pdf': kl.ab-2015.p1.form20   # Booth Wise Result Booth-wise final result of 2015 bye-election Booth Wise Result (Booth_Wise_Result_Booth_wise_final_result_of_2015_bye_electi)
+earlier_versions: {}

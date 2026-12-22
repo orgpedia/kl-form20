@@ -1,0 +1,25 @@
+# Kerala's settings, rendered from template.ec-form20's states.yml by copier (spec.md §E5a): change them there,
+# then make update_from_copier. The code reads this file: the state's code, its elections and keys, the flow's ids.
+code: kl
+name: Kerala
+kind: state
+dataset: Orgpedia/ec-form20
+profile: klform20-1
+doc_type: kl_form20
+id_prefix: KLF20_
+languages: ["eng"]
+elections:
+  ge-2009: {"topic": "Lok Sabha 2009"}
+  ae-2011: {"topic": "Kerala Assembly 2011"}
+  ge-2014: {"topic": "Lok Sabha 2014"}
+  ab-2015: {"topic": "Kerala Assembly by-elections 2015"}
+  ae-2016: {"topic": "Kerala Assembly 2016"}
+  ab-2017: {"topic": "Kerala Assembly by-elections 2017"}
+  ab-2018: {"topic": "Kerala Assembly by-elections 2018"}
+  ab-2019: {"topic": "Kerala Assembly by-elections 2019"}
+  ge-2019: {"topic": "Lok Sabha 2019"}
+  ae-2021: {"topic": "Kerala Assembly 2021", "constituencies": 140}
+  ge-2024: {"topic": "Lok Sabha 2024", "constituencies": 140}
+  ab-2025: {"topic": "Kerala Assembly by-elections 2025"}
+  ae-2026: {"topic": "Kerala Assembly 2026", "constituencies": 140}
+  gb-unknown: {"topic": "Lok Sabha by-elections (year not known)"}
