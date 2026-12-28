@@ -1,0 +1,101 @@
+{
+  "name": "kl.ge-2014.ac35.form20.pdf",
+  "file_id": "f_2a4568baa1ad7b22",
+  "source": {
+    "path": "input/pdfs/kl/form20/ge-2014/kl.ge-2014.ac35.form20.pdf",
+    "sha256": "2a4568baa1ad7b22f95a9cc3ad19222c9ed0a54503fbe068328228b739b8975e",
+    "sha1": "UWKCQJNZA2PXNC75GEYVZSLXCU2CNBU5"
+  },
+  "state": {
+    "last_revision": 10,
+    "edits_file": "kl.ge-2014.ac35.form20.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {},
+    "steps_seen": {
+      "import": "2a4568baa1ad7b22f95a9cc3ad19222c9ed0a54503fbe068328228b739b8975e 2a4568baa1ad7b22f95a9cc3ad19222c9ed0a54503fbe068328228b739b8975e 1",
+      "text": "2ba231b7cdbd433f fd25358af359ee33 1",
+      "layer_kind": "577c45dffb62891b 3e5232f6823ece15 1",
+      "lines": "fb980013d66c5830 508a83a7960fbb9b 1",
+      "page_kind": "cecf3131ea54c7e2 1d483172fdbbc0b9 1",
+      "layout": "025e4ee17fe77cfd b579639d2a89f484 1",
+      "tables": "38bd535bbad24286 097c693e3b749521 1",
+      "table_check": "08b76d1c4eb3e73f e23ec5128c273c9f 1",
+      "scan_split": "ec99ca0bd017a49b 87cfb7765b756713 1",
+      "check": "5cc8b4aa196dc5d5 9d6e764b4fcb7dc6 1"
+    }
+  },
+  "status": "done",
+  "issues": {
+    "total": 2,
+    "by_code": {
+      "f20:row_sum": {
+        "severity": "error",
+        "count": 1,
+        "step": "check"
+      },
+      "f20:rows_checked": {
+        "severity": "info",
+        "count": 1,
+        "step": "check"
+      }
+    }
+  },
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "d5b84331a5354923"
+    },
+    "layer_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "lines": {
+      "task": "f20_lines",
+      "version": "1",
+      "config_hash": "ec661a2372b543d3"
+    },
+    "page_kind": {
+      "task": "f20_page_kind",
+      "version": "1",
+      "config_hash": "748091a93e1e0cee"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "3b4096e23a3ec897"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "72f23fc8b5a37767"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "5b96d77c36af9378"
+    },
+    "scan_split": {
+      "task": "f20_scan_tables",
+      "version": "6",
+      "config_hash": "1d13c6bdd568e54a"
+    },
+    "check": {
+      "task": "f20_check",
+      "version": "3",
+      "config_hash": "dd856fadb525c2b1"
+    }
+  },
+  "pages": 9,
+  "image_pages": 0,
+  "output": {
+    "path": "../../../export/form20/build_doc_/kl.ge-2014.ac35.form20.pdf.govdoc.json.zst",
+    "sha256": "2d4cc42ec6d9f55a92be1d29e1acb1d8e1580fb24ccbfe7d461224c4d0b0e311",
+    "sha1": "B2ITCFHE6EDL3COXWQIQWSCYHSPUXUUS",
+    "size": 55600,
+    "revision": 10
+  },
+  "fingerprint_applies": "b3613dad65126f77",
+  "fingerprint": "df20f32e1734bd1e"
+}

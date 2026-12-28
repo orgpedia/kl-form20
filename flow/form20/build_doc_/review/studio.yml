@@ -1,0 +1,24 @@
+# GovDoc Studio: how build_doc_'s Form 20s are reviewed (orgpedia/doc specs/studio.md §R2). Paths are relative to the
+# task's folder. The config chooses and labels; it never changes how the reviewer works.
+collection: kl-form20
+title: Kerala Form 20 — the vote tables as read
+files: output/*.govdoc.json.zst
+pdfs: input/pdfs                             # <name>.pdf for <name>.govdoc.json.zst
+profiles: src/data/profiles/klform20-1.json
+goal: [text]
+unit: kl_form20
+levels: [document, tables, blocks, lines, words]
+text: {script: latn, digits: as_written, original_text: show}
+
+documents:                                   # the documents screen
+  columns:
+    - {label: File, from: file}
+    - {label: Pages, from: pages}
+    - {label: Tables, from: tables}
+
+issues:
+  categories:                                # code -> category; the panel groups issues by category
+    arithmetic: [f20:row_sum, f20:column_sum, f20:no_vote_table]
+    tables: [core:table_total, core:table_rows_missing, core:cell_spill, core:table_column_empty]
+    text: [core:text_left, core:text_unread, core:text_broken_reph]
+  collapse: [info]

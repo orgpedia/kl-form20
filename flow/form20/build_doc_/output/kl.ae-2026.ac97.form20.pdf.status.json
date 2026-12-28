@@ -1,0 +1,101 @@
+{
+  "name": "kl.ae-2026.ac97.form20.pdf",
+  "file_id": "f_4bc80c33ee7d5458",
+  "source": {
+    "path": "input/pdfs/kl/form20/ae-2026/kl.ae-2026.ac97.form20.pdf",
+    "sha256": "4bc80c33ee7d545897c4ab32c25babc98a430961748fa9b17fbaccad83314c12",
+    "sha1": "YGPMAF5WRE7C57ATVLCT53E2LMU6MLKT"
+  },
+  "state": {
+    "last_revision": 10,
+    "edits_file": "kl.ae-2026.ac97.form20.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {},
+    "steps_seen": {
+      "import": "4bc80c33ee7d545897c4ab32c25babc98a430961748fa9b17fbaccad83314c12 4bc80c33ee7d545897c4ab32c25babc98a430961748fa9b17fbaccad83314c12 1",
+      "text": "4f6803e0376b5dff 6c90df2f30951866 1",
+      "layer_kind": "4eb088e70358d948 9b113ce217792470 1",
+      "lines": "38590b8a444b8c91 636c9fef741a9e84 1",
+      "page_kind": "4b26deeac6fb4604 85e63ed27004a1b5 1",
+      "layout": "4843d5229bd03733 d87245f853e8aa5b 1",
+      "tables": "5d6a40720d03d66f ef94a161df716cb5 1",
+      "table_check": "ab94c90c153a19a0 cd83b8ff6abad997 1",
+      "scan_split": "14fed421ce50efb2 f518f5cf45ad5c3c 1",
+      "check": "484cb06f602ef05c 2f2a635c3f33b9a8 1"
+    }
+  },
+  "status": "done",
+  "issues": {
+    "total": 10,
+    "by_code": {
+      "core:table_total": {
+        "severity": "warning",
+        "count": 9,
+        "step": "table_check"
+      },
+      "f20:rows_checked": {
+        "severity": "info",
+        "count": 1,
+        "step": "check"
+      }
+    }
+  },
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "d5b84331a5354923"
+    },
+    "layer_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "lines": {
+      "task": "f20_lines",
+      "version": "1",
+      "config_hash": "ec661a2372b543d3"
+    },
+    "page_kind": {
+      "task": "f20_page_kind",
+      "version": "1",
+      "config_hash": "748091a93e1e0cee"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "3b4096e23a3ec897"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "72f23fc8b5a37767"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "5b96d77c36af9378"
+    },
+    "scan_split": {
+      "task": "f20_scan_tables",
+      "version": "6",
+      "config_hash": "1d13c6bdd568e54a"
+    },
+    "check": {
+      "task": "f20_check",
+      "version": "3",
+      "config_hash": "dd856fadb525c2b1"
+    }
+  },
+  "pages": 9,
+  "image_pages": 0,
+  "output": {
+    "path": "../../../export/form20/build_doc_/kl.ae-2026.ac97.form20.pdf.govdoc.json.zst",
+    "sha256": "6f4bc4fdd6f3e59af50bdf942bcd523851e79ad0b528f6da33751c4b3b851548",
+    "sha1": "PHGDJ5F2OY4ZJA2I3ICOULMCJ4RL4MNJ",
+    "size": 48172,
+    "revision": 10
+  },
+  "fingerprint_applies": "b3613dad65126f77",
+  "fingerprint": "df20f32e1734bd1e"
+}
